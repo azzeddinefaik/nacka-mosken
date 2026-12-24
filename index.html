@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d35">
+  <meta name="description" content="Nacka Somaliska Förening – en plats för gemenskap, bön och omtanke i Saltsjöbaden. Se bönetider för 2027.">
+  <title>Nacka Somaliska Förening | Bönetider 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pdf.css">
+  <script src="node_modules/jspdf/dist/jspdf.umd.min.js" defer></script>
+  <script src="times.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="pdf.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#hem" aria-label="Nacka Somaliska Förening, startsida"><span class="brand-mark" aria-hidden="true">☾</span><span>NACKA SOMALISKA<small>FÖRENING</small></span></a>
+    <nav aria-label="Huvudmeny"><a href="#hem">Hem</a><a href="#bonetider">Bönetider</a><a href="#om-oss">Om oss</a><a href="#kontakt" class="nav-contact">Kontakta oss <span>↗</span></a></nav>
+  </header>
+
+  <main id="hem">
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true"></div><div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow light"><span></span> VÄLKOMMEN TILL VÅR GEMENSKAP</p>
+        <p class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <h1>En plats för tro,<br><em>gemenskap & omtanke.</em></h1>
+        <p class="hero-copy">Välkommen till Nacka Somaliska Förening. Här möts vi i bönen, i gemenskapen och i vardagen.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#bonetider">Se bönetider <span>↗</span></a><a class="hero-link" href="#om-oss">Lär känna oss <span>→</span></a></div>
+      </div>
+      <div class="hero-bottom wrap"><span>EN PLATS ATT HÖRA HEMMA</span><span>SALTSJÖBADEN, NACKA &nbsp; ↗</span></div>
+    </section>
+
+    <section class="intro wrap" id="om-oss"><div><p class="eyebrow"><span></span> TILLSAMMANS I NACKA</p><h2>En gemenskap<br>öppen för <em>alla.</em></h2></div><div class="intro-copy"><p>En plats där tron för oss samman och där varje möte stärker vår gemenskap.</p><p>Hos Nacka Somaliska Förening samlas vi för bön, gemenskap och omtanke om varandra. Varmt välkommen precis som du är.</p><a class="text-link" href="#kontakt">Hitta till oss <span>↗</span></a></div><div class="intro-seal" aria-hidden="true"><span>✳</span> TRO · GEMENSKAP · OMTANKE</div></section>
+
+    <section class="prayers" id="bonetider"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> PLANERA DIN DAG</p><h2>Årets <em>bönetider.</em></h2><p class="section-copy">En stund för eftertanke, varje dag. Här hittar du bönetider för hela 2027.</p></div><div class="location"><span class="location-icon">⌖</span><span><small>VISAR TIDER FÖR</small>Stockholm <em>· nära Nacka</em></span></div></div>
+      <div class="calendar-card">
+        <div class="calendar-top"><div><p class="calendar-kicker">BÖNEKALENDER <span> / </span> 2027</p><h3 id="month-title">Januari <span>2027</span></h3></div><div class="calendar-actions"><div class="calendar-controls"><button id="previous-month" class="arrow" type="button" aria-label="Föregående månad">←</button><label class="sr-only" for="month-select">Välj månad</label><select id="month-select"></select><button id="next-month" class="arrow" type="button" aria-label="Nästa månad">→</button></div><button id="download-pdf" class="download-pdf" type="button">Ladda ner PDF <span aria-hidden="true">↓</span></button></div></div>
+        <p id="pdf-status" class="pdf-status" role="status" aria-live="polite"></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Bönetider för vald månad"><table><thead><tr><th scope="col">DATUM</th><th scope="col">FAJR</th><th scope="col">SOLUPPGÅNG</th><th scope="col">DHUHR</th><th scope="col">ASR</th><th scope="col">MAGHRIB</th><th scope="col">ISHA</th></tr></thead><tbody id="prayer-rows"></tbody></table></div>
+        <div class="calendar-footer"><span><span class="info-icon">i</span> Stockholmstider i svensk lokal tid. Bekräfta lokal anpassning för Nacka/Saltsjöbaden med föreningen.</span><a href="https://www.islamiskaforbundet.se/bonetider/" target="_blank" rel="noopener noreferrer">Källa: Islamiska Förbundet ↗</a></div>
+      </div>
+      <p class="calendar-note">Tiderna visar bönens början, inte nödvändigtvis tider för gemensam bön i moskén.</p>
+    </div></section>
+
+    <section class="visit wrap" id="kontakt"><div class="visit-copy"><p class="eyebrow light"><span></span> DU ÄR VARMT VÄLKOMMEN</p><h2>Vi ses <em>hos oss.</em></h2><p>Har du frågor eller vill du komma förbi? Hör gärna av dig. Vi ser fram emot att träffa dig.</p><a href="tel:+46734453441" class="button button-gold">Ring oss <span>↗</span></a></div><div class="visit-details"><div><small>BESÖKSADRESS</small><p>Harrgatan 15 bv<br>133 42 Saltsjöbaden</p><a href="https://maps.google.com/?q=Harrgatan+15,+133+42+Saltsj%C3%B6baden" target="_blank" rel="noopener noreferrer">Visa vägbeskrivning ↗</a></div><div><small>TELEFON</small><p><a href="tel:+46734453441">073 445 34 41</a></p></div><div><small>STÖTTA FÖRENINGEN</small><p>Swish: 123 596 30 53<br>Plusgiro: 12 66 74-1</p></div></div><span class="visit-star" aria-hidden="true">✳</span></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#hem"><span class="brand-mark" aria-hidden="true">☾</span><span>NACKA SOMALISKA<small>FÖRENING</small></span></a><p>En plats för tro, gemenskap och omtanke.</p><a href="#hem">Till toppen ↑</a></div><div class="wrap footer-bottom"><span>© 2027 NACKA SOMALISKA FÖRENING</span><span>GJORD MED OMTANKE I NACKA</span></div></footer>
+</body>
+</html>

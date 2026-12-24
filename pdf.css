@@ -1,0 +1,7 @@
+.calendar-actions{display:flex;align-items:center;gap:12px}
+.download-pdf{height:39px;padding:0 16px;border:0;border-radius:2px;background:#1a493d;color:#fff;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
+.download-pdf:hover{background:#28614f}
+.download-pdf span{margin-left:12px;font-size:16px}
+.pdf-status:empty{display:none}
+.pdf-status:not(:empty){margin:0 34px 20px;color:#a33b2d;font-size:12px}
+@media(max-width:750px){.calendar-actions{width:100%;flex-wrap:wrap}.calendar-controls{flex:1;min-width:220px}.download-pdf{flex:1;min-width:150px}.pdf-status:not(:empty){margin:0 20px 20px}}
